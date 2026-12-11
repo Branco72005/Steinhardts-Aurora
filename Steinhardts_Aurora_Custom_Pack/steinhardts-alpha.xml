@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+  <info>
+    <update version="0.1.0">
+      <file name="steinhardts-alpha.xml" url="steinhardts-alpha.xml" />
+    </update>
+  </info>
+  <element name="Pact of the Trigger" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_PACT_OF_THE_TRIGGER">
+    <supports>Pact Boon</supports>
+    <description>
+      <p>You can use your action to create a Hex Gun in an empty hand, choosing its Revolver or Sniper form. The Hex Gun serves as your spellcasting focus.</p>
+      <p>The Hex Gun disappears if it is more than 5 feet away from you for 1 minute or longer, if you create it again, dismiss it, or die.</p>
+      <p>Its form determines the special cantrip interactions described in the source book. Consult the supplied Alpha PDF for the complete rules.</p>
+    </description>
+    <sheet usage="Action">
+      <description>Create a Hex Gun in an empty hand (Revolver or Sniper). It serves as your spellcasting focus and vanishes if separated from you by more than 5 feet for 1 minute or longer, recreated, dismissed, or if you die.</description>
+    </sheet>
+  </element>
+  <element name="Agonizing Shots" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_AGONIZING_SHOTS">
+    <supports>Eldritch Invocation, Pact of the Trigger</supports>
+    <prerequisite>Pact of the Trigger feature</prerequisite>
+    <description><p>When you cast a cantrip with your Hex Gun, add your Charisma modifier to one damage roll if it does not already include it.</p></description>
+    <sheet><description>When you cast a cantrip with your Hex Gun, add your Charisma modifier to one damage roll if it does not already include it.</description></sheet>
+  </element>
+  <element name="Bullet Hell" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_BULLET_HELL">
+    <supports>Eldritch Invocation, Pact of the Trigger</supports>
+    <prerequisite>Pact of the Trigger feature (Revolver form)</prerequisite>
+    <description><p>Revolver-form invocation. The full reaction, saving throw, and damage procedure is on page 108 of the supplied Alpha PDF; consult that page before use.</p></description>
+    <sheet><description>Revolver-form invocation; see page 108 of the supplied Alpha PDF for its complete mechanics.</description></sheet>
+  </element>
+  <element name="Crippling Shot" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_CRIPPLING_SHOT">
+    <supports>Eldritch Invocation, Pact of the Trigger</supports>
+    <prerequisite>Pact of the Trigger feature (Revolver form)</prerequisite>
+    <description><p>Once on each of your turns when you damage a creature with your Hex Gun, you can reduce its speed to 0 until the start of your next turn. Uses equal to your Charisma modifier (minimum 1); regain all uses after a short or long rest.</p></description>
+    <sheet><description>Once on each of your turns when you damage a creature with your Hex Gun, you can reduce its speed to 0 until the start of your next turn. Uses equal to Charisma modifier (minimum 1); regain on a short or long rest.</description></sheet>
+  </element>
+  <element name="Dead Eye" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_DEAD_EYE">
+    <supports>Eldritch Invocation, Pact of the Trigger</supports>
+    <prerequisite>15th level, Pact of the Trigger feature (Sniper form)</prerequisite>
+    <description><p>Sniper-form invocation. See page 108 of the supplied Alpha PDF for the complete aiming and attack procedure.</p></description>
+    <sheet><description>Sniper-form invocation; see page 108 of the supplied Alpha PDF for its complete mechanics.</description></sheet>
+  </element>
+  <element name="Headshots" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_HEADSHOTS">
+    <supports>Eldritch Invocation, Pact of the Trigger</supports>
+    <prerequisite>9th level, Pact of the Trigger feature (Sniper form)</prerequisite>
+    <description><p>Sniper-form invocation. See page 108 of the supplied Alpha PDF for the full bonus-action and critical-hit effect.</p></description>
+    <sheet><description>Sniper-form invocation; see page 108 of the supplied Alpha PDF for its complete mechanics.</description></sheet>
+  </element>
+  <element name="Quickstep" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_QUICKSTEP">
+    <supports>Eldritch Invocation, Pact of the Trigger</supports>
+    <prerequisite>7th level, Pact of the Trigger feature</prerequisite>
+    <description><p>When an enemy makes a melee attack against you, you can use your reaction to move up to 5 feet away without provoking opportunity attacks. Uses equal to your Charisma modifier (minimum 1); regain all uses after a short or long rest.</p></description>
+    <sheet><description>Reaction: move up to 5 feet away from an enemy making a melee attack against you without provoking opportunity attacks. Uses equal to Charisma modifier (minimum 1); regain on a short or long rest.</description></sheet>
+  </element>
+  <element name="Reckless Fire" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_RECKLESS_FIRE">
+    <supports>Eldritch Invocation, Pact of the Trigger</supports>
+    <prerequisite>Pact of the Trigger feature</prerequisite>
+    <description><p>When you roll a 1 or 2 on a damage die for a cantrip cast with your Hex Gun, you can reroll that die and must use the new result.</p></description>
+    <sheet><description>When you roll a 1 or 2 on a damage die for a cantrip cast with your Hex Gun, reroll that die and use the new result.</description></sheet>
+  </element>
+  <element name="Repeating Cantrips" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_REPEATING_CANTRIPS">
+    <supports>Eldritch Invocation, Pact of the Trigger</supports>
+    <prerequisite>5th level, Pact of the Trigger feature</prerequisite>
+    <description><p>See page 109 of the supplied Alpha PDF for the complete effect and limitations.</p></description>
+    <sheet><description>Invocation requiring 5th level and Pact of the Trigger; see page 109 of the supplied Alpha PDF for its complete mechanics.</description></sheet>
+  </element>
+  <element name="Ricochet" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_RICOCHET">
+    <supports>Eldritch Invocation, Pact of the Trigger</supports>
+    <prerequisite>7th level, Pact of the Trigger feature</prerequisite>
+    <description><p>See page 109 of the supplied Alpha PDF for the complete ricochet rules.</p></description>
+    <sheet><description>Invocation requiring 7th level and Pact of the Trigger; see page 109 of the supplied Alpha PDF for its complete mechanics.</description></sheet>
+  </element>
+  <element name="Riposte" type="Class Feature" source="Steinhardt's Guide to the Eldritch Hunt (Alpha)" id="ID_CUSTOM_SGTEH_RIPOSTE">
+    <supports>Eldritch Invocation, Pact of the Trigger</supports>
+    <prerequisite>7th level, Pact of the Trigger feature (Revolver form)</prerequisite>
+    <description><p>See page 109 of the supplied Alpha PDF for the complete reaction attack rules.</p></description>
+    <sheet><description>Revolver-form invocation requiring 7th level; see page 109 of the supplied Alpha PDF for its complete mechanics.</description></sheet>
+  </element>
+</elements>
