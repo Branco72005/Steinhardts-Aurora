@@ -1,14 +1,15 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <index>
   <info>
     <name>Steinhardt's Guide to the Eldritch Hunt (Alpha Custom Reference)</name>
-    <description>Partial custom reference conversion of Pact of the Trigger and its invocations from the user's Alpha PDF.</description>
-    <author url="">Custom personal-use conversion</author>
-    <update version="0.1.0">
-      <file name="steinhardts-alpha.index" url="steinhardts-alpha.index" />
+    <description>Partial custom reference conversion of Pact of the Trigger and its invocations.</description>
+    <author>Custom personal-use conversion</author>
+    <update version="0.1.1">
+      <file name="steinhardts-alpha.index" url="https://raw.githubusercontent.com/Branco72005/Steinhardts-Aurora/main/Steinhardts_Aurora_Custom_Pack/steinhardts-alpha.index" />
     </update>
   </info>
   <files>
-    <file name="steinhardts-alpha.xml" url="steinhardts-alpha.xml" />
+    <file name="steinhardts-alpha.xml" url="https://raw.githubusercontent.com/Branco72005/Steinhardts-Aurora/main/Steinhardts_Aurora_Custom_Pack/steinhardts-alpha.xml" />
   </files>
 </index>
